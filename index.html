@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth bg-[#020617]">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noten Manager - Notenrechner für FOS/BOS</title>
+    <meta name="description" content="NotenManager berechnet deinen Abi-Schnitt nach dem 0-15-Punkte-System für FOS/BOS. App für iOS, Android und Web mit Abi-Rechner, Prognosen und Cloud Sync aus Deutschland." />
+    <meta name="keywords" content="NotenManager, Abi Rechner, FOS BOS, 15 Punkte System, Abiturnote berechnen, Notenverwaltung, Schulnoten App, Abi Notenrechner" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://noten-manager-landingpage.web.app" />
+    <meta name="theme-color" content="#0ea5e9" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    <meta property="og:title" content="Noten Manager - Notenrechner für FOS/BOS" />
+    <meta property="og:description" content="Berechne deinen Abi-Schnitt mit dem offiziellen 0-15-Punkte-System, simuliere Prüfungen und nutze FOS/BOS-Vorlagen in der NotenManager App." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://noten-manager-landingpage.web.app" />
+    <meta property="og:image" content="https://noten-manager-landingpage.web.app/og-image.png" />
+    <meta property="og:site_name" content="Noten Manager" />
+    <meta property="og:locale" content="de_DE" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Noten Manager - Notenrechner für FOS/BOS" />
+    <meta name="twitter:description" content="Abi-Rechner für FOS/BOS mit 0-15 Punkten, Prüfungs-Simulator und Cloud Sync. Verfügbar für iOS, Android und Web." />
+    <meta name="twitter:image" content="https://noten-manager-landingpage.web.app/og-image.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+              display: ['"Plus Jakarta Sans"', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#f0f9ff',
+                100: '#e0f2fe',
+                400: '#38bdf8',
+                500: '#0ea5e9',
+                600: '#0284c7',
+                900: '#0c4a6e',
+              },
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.25"
+  }
+}
+</script>
+<style>
+  /* Prevent initial flash of colored backgrounds before app mounts */
+  html, body, #root { background: #020617; }
+  .bg-layer { opacity: 0; visibility: hidden; }
+  body.bg-ready .bg-layer { opacity: 1; visibility: visible; transition: opacity 150ms ease; }
+</style>
+</head>
+  <body>
+    <!-- Animated Background Elements -->
+    <div class="perspective-grid-container bg-layer">
+      <div class="perspective-grid"></div>
+    </div>
+    
+    <!-- Moving Blobs -->
+    <div class="fixed top-0 left-0 w-full h-full overflow-hidden pointer-events-none -z-1 bg-layer">
+        <div class="bg-blob bg-blue-600 w-[500px] h-[500px] top-[-10%] left-[-10%] animate-blob"></div>
+        <div class="bg-blob bg-purple-600 w-[500px] h-[500px] top-[20%] right-[-10%] animate-blob" style="animation-delay: -5s;"></div>
+        <div class="bg-blob bg-indigo-600 w-[400px] h-[400px] bottom-[-10%] left-[20%] animate-blob" style="animation-delay: -10s;"></div>
+    </div>
+    
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
